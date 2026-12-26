@@ -1,4 +1,4 @@
-# Daily Task Tracker
+# Daily Task Tracker - Completely Vibe coded
 
 A minimal calendar-based task manager with offline data persistence.
 
